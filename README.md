@@ -42,6 +42,7 @@ This repo is aiming to share all startup funding opportunies, including pre-seed
 | **[Jumpstart Foundry](https://jsf.co/)** | Pre-Seed/Seed (150K) | Nashville, TN, US | <a href="https://jsf.co/apply/">Apply</a> | Rolling |
 | **[SURGE Ventures (2023)](https://www.surgeventures.com/)** | Pre-Seed/Seed | Menlo Park, CA, US | <a href="https://www.surgeventures.com/apply">Apply</a> | Rolling |
 | **[RevUp Capital](https://www.revupfund.com/)** | Pre-Seed/Seed (350K-400K) | USA | <a href="https://docs.google.com/forms/d/e/1FAIpQLSe3LjCpDBUnVtd2IgNvZvV_uRC8mZJ0sioFCN2ZfFiLeGpvjQ/viewform">Apply</a> | Rolling |
+| **[Creditable Builder Program](https://creditable.vc/)** | Pre-Seed/Seed (in-kind $200/month AI plan, network and help with eligible credits under a separate 7% equity agreement) | San Francisco, CA / Remote | <a href="https://creditable.vc/apply">Apply</a> | 2026-12-14 |
 
 
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
